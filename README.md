@@ -18,7 +18,10 @@ La plataforma de un campeonato de automovilismo virtual argentino que se corre e
 
 ## Con qué está hecho
 
-React, TypeScript y Vite. Los datos se guardan en Supabase, que es PostgreSQL, y la página está publicada en Vercel.
+React, TypeScript y Vite, publicada en Vercel. Usa dos servicios para guardar la información:
+
+- **Supabase (PostgreSQL):** campeonatos, pilotos, fechas, resultados y cuentas.
+- **Cloudflare R2:** los archivos de las skins, que pasan por una API propia en Cloudflare Workers.
 
 ## Sobre este repositorio
 
