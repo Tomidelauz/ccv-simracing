@@ -23,3 +23,7 @@ React, TypeScript y Vite. Los datos se guardan en Supabase, que es PostgreSQL, y
 ## Sobre este repositorio
 
 Presenta el proyecto. El código no está publicado.
+
+---
+
+Hecho por **[Tomás de la Uz](https://tomasdelauz.vercel.app)**. Más proyectos en [mi perfil](https://github.com/Tomidelauz).
